@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: askin-25
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: npm start
+    healthCheckPath: /api/status
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

@@ -1,0 +1,8 @@
+Videolarını bu klasöre ekleyebilirsin (.mp4, .mov, .webm, .m4v).
+Tarih sırasıyla görünmesi için dosya adlarının başına tarih koyman yeterli:
+Örnek:
+  2025-10-18_yuruyus.mp4
+  2025-12-01_konser.mp4
+
+Not: .mp4 (H.264) formatı hem iPhone hem Android tarayıcılarda en hızlı ve sorunsuz açılır.
+

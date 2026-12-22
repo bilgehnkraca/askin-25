@@ -1,0 +1,15 @@
+# macOS metadata & AppleDouble files
+.DS_Store
+._*
+**/._*
+
+# Large local backup media
+_orijinal_medya/
+assets/photos/_orijinal_heic/
+
+# Local runtime data & session secret
+data/
+
+# Dependencies & logs
+node_modules/
+*.log

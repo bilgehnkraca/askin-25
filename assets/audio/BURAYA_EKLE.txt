@@ -1,0 +1,4 @@
+Sayfada çalacak şarkıları bu klasöre ekleyebilirsin (.mp3, .m4a, .wav, .ogg, .aac).
+Dosya adları sıralama için kullanılır (ör. 01_sarki.mp3, 02_sarki.mp3).
+Şarkı başlıklarını değiştirmek istersen config.json içindeki "audio.titles" bölümünü düzenleyebilirsin.
+

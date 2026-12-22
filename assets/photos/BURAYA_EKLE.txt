@@ -1,0 +1,10 @@
+Fotoğraflarını bu klasöre ekleyebilirsin (.jpg, .jpeg, .png, .webp, .gif, .heic).
+Tarih sırasıyla görünmesi için dosya adlarının başına tarih koyman yeterli:
+Örnek:
+  2025-10-12_ilk-gun.jpg
+  2025-11-04_kahve.jpg
+  2025-12-23_dogum-gunu.jpg
+
+Dosya adında tarih yoksa, dosyanın değiştirilme tarihine göre sıralanır.
+Not: iPhone'dan HEIC yerine JPG/PNG olarak aktarırsan tüm telefon tarayıcılarında en sorunsuz açılır.
+

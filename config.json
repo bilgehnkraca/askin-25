@@ -1,0 +1,108 @@
+{
+  "port": 3000,
+  "recipientName": "Aşkın",
+  "senderName": "Bilgehan",
+  "birthDate": "23/12/2001",
+  "turningAge": 25,
+  "window": {
+    "start": "2026-12-23T00:00:00+03:00",
+    "end": "2026-12-23T23:59:59+03:00"
+  },
+  "previewMode": false,
+  "entryPassword": {
+    "accepted": [
+      "12/10/2025",
+      "12.10.2025",
+      "12-10-2025",
+      "12 10 2025",
+      "12102025"
+    ],
+    "hint": "Tarihi bizim belirlemiş olmamız..."
+  },
+  "adminKey": "bilgehan-2312",
+  "closing": {
+    "lines": [
+      "Bazı izler zamana değil, kalbe yazılır.",
+      "Her şeyin en büyük iyikisi sensin."
+    ],
+    "title": "İyi ki doğdun, Aşkın.",
+    "signature": "— Bilgehan"
+  },
+  "waitingScreen": {
+    "eyebrow": "23 ARALIK",
+    "title": "Henüz zamanı değil.",
+    "subtitle": "Bu sayfa yalnızca bir günlüğüne açılacak."
+  },
+  "expiredScreen": {
+    "eyebrow": "23 ARALIK",
+    "title": "Bu sayfa artık kapandı.",
+    "subtitle": "Yalnızca o güne aitti. İyi ki doğdun."
+  },
+  "audio": {
+    "volume": 0.6,
+    "titles": {}
+  },
+  "mediaDates": {},
+  "questions": [
+    {
+      "id": 1,
+      "type": "open",
+      "prompt": "İlk buluştuğumuz yer neresiydi?",
+      "placeholder": "Cevabını buraya yaz..."
+    },
+    {
+      "id": 2,
+      "type": "open",
+      "prompt": "Bu fotoğraf sana ilk neyi hatırlatıyor?",
+      "placeholder": "İçinden geleni yaz..."
+    },
+    {
+      "id": 3,
+      "type": "open",
+      "prompt": "Bizimle özdeşleşen o küçük detay neydi?",
+      "placeholder": "Cevabını buraya yaz..."
+    },
+    {
+      "id": 4,
+      "type": "open",
+      "prompt": "Geriye dönüp baktığında yüzünü en çok ne gülümsetiyor?",
+      "placeholder": "Tek bir cümle bile yeter..."
+    },
+    {
+      "id": 5,
+      "type": "open",
+      "prompt": "Unutamadığın o an?",
+      "placeholder": "Cevabını buraya yaz..."
+    },
+    {
+      "id": 6,
+      "type": "open",
+      "prompt": "Şu an çalan şarkı sana ne hissettirdi?",
+      "placeholder": "İçinden gelirse yaz..."
+    },
+    {
+      "id": 7,
+      "type": "open",
+      "prompt": "Sence bizim en sevdiğimiz alışkanlık neydi?",
+      "placeholder": "Cevabını buraya yaz..."
+    },
+    {
+      "id": 8,
+      "type": "open",
+      "prompt": "Yeni yaşında kendin için en çok ne diliyorsun?",
+      "placeholder": "25 yaşından bir dilek..."
+    },
+    {
+      "id": 9,
+      "type": "open",
+      "prompt": "Hâlâ aklında kalan o cümle/kelime?",
+      "placeholder": "Cevabını buraya yaz..."
+    },
+    {
+      "id": 10,
+      "type": "open",
+      "prompt": "Bu sayfa kapanmadan önce bırakmak istediğin tek bir şey varsa...",
+      "placeholder": "İstersen buraya bırakabilirsin..."
+    }
+  ]
+}
